@@ -1,3 +1,1 @@
-"Hello World!!!!!" 
-"Modified file 1" 
-"Modifying file 1" 
+"File in feature-x" 
