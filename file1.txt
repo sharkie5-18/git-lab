@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 "Hello World!!!!!" 
 "Modified file 1" 
 "Modifying file 1" 
 "File in master" 
+=======
+"File in feature-x" 
+>>>>>>> feature-x
